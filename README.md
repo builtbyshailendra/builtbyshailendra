@@ -1,6 +1,6 @@
 # Hi, I'm Shailendra 👋
 
-**AI evaluation, forward deployed and cloud engineering** · Python · Go · Kubernetes · Terraform · AWS · Azure<br>
+**Forward deployed, AI and reliability engineering** · Python · Go · Kubernetes · Terraform · AWS · Azure<br>
 Certified Kubernetes Administrator (CKA) · Red Hat Certified System Administrator (RHCSA)
 
 I build AI systems around how a team really works, and the tests that show whether they can be trusted.
@@ -8,96 +8,106 @@ I build AI systems around how a team really works, and the tests that show wheth
 I come from the production side: Kubernetes, Terraform, CI/CD, observability and cloud cost.
 So I test things the way production breaks them: crashed releases, database outages, network partitions, two people clicking at once.
 
+[![My desk: the lines of the Outage Museum and a receipt from an LLM server](https://raw.githubusercontent.com/builtbyshailendra/builtbyshailendra.github.io/main/desk.png)](https://builtbyshailendra.github.io/)
+
 ## ⭐ Featured projects
+
+You can try five of these six in your browser. They all lie on the desk of my [website](https://builtbyshailendra.github.io/).
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📅 [renewal-desk](https://github.com/builtbyshailendra/renewal-desk)
+### 🏛️ [outage-museum](https://github.com/builtbyshailendra/outage-museum)
 
-A whole customer engagement, from discovery to handover. It finds the last day to stop a contract from renewing itself, shows the sentence that proves it, and needs two people to approve the letter. Real public contracts, fictional customer.
+Eleven famous outages, from Facebook 2010 to Cloudflare 2026, rebuilt with real servers and small enough to run on a laptop. **[Visit it](https://builtbyshailendra.github.io/outage-museum/)**
 
-- 195 contracts it had never seen: the renewal clause was in its top three all 64 times there was one
-- When it was sure of a deadline, it was right only 10 times out of 15, so a person confirms every one
-- On every push, CI starts the whole service and two people use it in a browser
+- Twelve safeguards tried on each. Four of them together stop all eleven
+- The automatic undo stopped none by itself, and made one worse
+- Get paged and repair one, or let an AI agent work the shift
 
-<sub>Python · FastAPI · PostgreSQL · React · Docker · Kubernetes</sub>
+<sub>Go · PostgreSQL · DNS · MCP</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 🎯 [approve-once](https://github.com/builtbyshailendra/approve-once)
+### 📅 [renewal-desk](https://github.com/builtbyshailendra/renewal-desk)
+
+A whole customer engagement, from discovery to handover. It finds the last day to stop a contract from renewing itself, and shows the sentence that proves it. Real public contracts, fictional customer. **[Try it](https://builtbyshailendra.github.io/renewal-desk/)**
+
+- 195 contracts it had never seen: the renewal clause was in its top three all 64 times there was one
+- When it was sure of a deadline, it was right only 10 times out of 15, so a person confirms every one
+
+<sub>Python · FastAPI · PostgreSQL · React · Docker · Kubernetes</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎯 [200-but-wrong](https://github.com/builtbyshailendra/200-but-wrong)
+
+A new prompt or model can answer every request with 200 OK and still be wrong. This releases it with a budget for wrong answers, and ends the release by itself. **[Try it](https://builtbyshailendra.github.io/200-but-wrong/)**
+
+- 17,100 releases of real models: it shipped 0.1% of the bad ones, and sent back 0.3% of the good ones
+- A quarter of the extra wrong answers that a planned A/B test costs
+- The same rules in Go, JavaScript and Python, checked against each other
+
+<sub>Go · sequential statistics · OpenAI API · Prometheus</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧾 [receipt-please](https://github.com/builtbyshailendra/receipt-please)
+
+An LLM server, written from scratch without any library. Every answer comes with a receipt: where the time went, who made you wait, and what would have changed that. **[Try it](https://builtbyshailendra.github.io/receipt-please/)**
+
+- The blame was tested by taking the accused out: it missed 6 of 132 cases, the obvious way 76
+- 120 tokens a second on 2 CPUs, where llama.cpp writes 135
+- The same code runs a real model in your browser
+
+<sub>Go · SIMD on x86 and ARM · WebAssembly · scheduling</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 [drop-test](https://github.com/builtbyshailendra/drop-test)
+
+Does your Kubernetes rollout lose requests? This counts them, explains each one, writes the fix, and proves it on a copy. **[See a report](https://builtbyshailendra.github.io/drop-test/)**
+
+- In a normal tutorial shop, 95 of 923 requests were lost. With its fix, none
+- 11 planted mistakes, and it named every one
+- The blame is checked against the kernel's own records
+
+<sub>Go · Kubernetes · GitHub Action</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔏 [approve-once](https://github.com/builtbyshailendra/approve-once)
 
 An evaluation task for coding agents, made from a real bug in my own project: one human approval could run the same action twice.
 
 - The grader sets up each race on purpose, so broken code is caught every time
 - 21 checks on the grader itself: 4 correct designs that must pass, 17 wrong answers that must fail
-- Covers crashes, retries, edits and a script that bypasses the service
 
 <sub>Harbor · Python · PostgreSQL · FastAPI · Docker</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 [field-copilot](https://github.com/builtbyshailendra/field-copilot)
-
-One AI copilot platform deployed for two fictional customers: an on-call copilot that investigates Kubernetes incidents and proposes fixes a person approves, and a policy copilot for nurses whose every quote is checked against the source.
-
-- Retrieval MRR 0.87–0.88 on 48 labelled questions (hybrid search + reranker)
-- Releases go out as Argo Rollouts canaries, promoted only if a quality self-check passes (healthy build 0.83, broken build 0.48)
-- Found that the usual 0.90 cache threshold would give 5 of 13 look-alike questions the wrong answer; shipped 0.98 in shadow mode
-
-<sub>Python · FastAPI · pgvector · Next.js · Helm · Argo CD · Terraform · AWS Bedrock</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ [mcp-gate](https://github.com/builtbyshailendra/mcp-gate)
-
-A policy gateway between AI agents and their tools (MCP): every tool call is checked against Cedar policies, deny by default, and the agent is told why.
-
-- Policy decision in 8–20 µs; about 0.5–1 ms added per tool call
-- Refuses 12 tricks that two JSON parsers could read differently; none reaches the tool server
-- Differential fuzzing found 2 real bugs, both fixed
-
-<sub>Go · Cedar · MCP · JSON-RPC · Go fuzzing</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏥 [prior-auth-workbench](https://github.com/builtbyshailendra/prior-auth-workbench)
-
-Prior-authorization intake for a fictional health plan, run like a customer deployment: a discovery pack with 33 requirements first, then the product.
-
-- FHIR R4, X12 278, fax and CRM requests become one queue, sorted by CMS's 72-hour / 7-day deadlines
-- AI pulls checklist facts from clinical notes, every quote is checked against the source, and only people decide
-- 194 automated tests; CI rolls back a crashing release on Kubernetes with 327 calls and 0 failures
-
-<sub>Python · PostgreSQL · TypeScript · HL7 FHIR R4 · X12 278 · Kubernetes · Playwright</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🗳️ [raft-kv](https://github.com/builtbyshailendra/raft-kv)
-
-A replicated key-value store on etcd's Raft library, tested by deterministic simulation: one seed controls every delay and fault, so any failure replays exactly.
-
-- 470,326 operations across 1,250 fault-injected runs, all linearizable (checked with Porcupine)
-- 7 planted bugs, every one caught
-- Lease-based reads went stale in 41 of 200 targeted runs even with equal clocks; ReadIndex reads in 0 of 200
-
-<sub>Go · etcd raft · deterministic simulation · Porcupine</sub>
 
 </td>
 </tr>
 </table>
 
 ## More projects
+
+#### 🤖 AI and agents
+
+| Project | What it does |
+|---|---|
+| 🤖 [field-copilot](https://github.com/builtbyshailendra/field-copilot) | One AI copilot platform deployed for two fictional customers: an on-call copilot and a policy copilot for nurses. Releases go out as canaries that need a passing quality check |
+| 🏥 [prior-auth-workbench](https://github.com/builtbyshailendra/prior-auth-workbench) | Prior-authorization intake for a fictional health plan: FHIR R4, X12 278, fax and CRM become one queue sorted by deadline. AI has to quote its source, and only people decide |
+| 🛡️ [mcp-gate](https://github.com/builtbyshailendra/mcp-gate) | A policy gateway between AI agents and their tools (MCP), deny by default, 8–20 µs per decision. Differential fuzzing found 2 real bugs, both fixed |
 
 #### ☁️ Cloud, infrastructure as code and cost
 
@@ -121,6 +131,7 @@ A replicated key-value store on etcd's Raft library, tested by deterministic sim
 
 | Project | What it does |
 |---|---|
+| 🗳️ [raft-kv](https://github.com/builtbyshailendra/raft-kv) | A replicated key-value store on etcd's Raft library: 470,326 operations across 1,250 fault-injected runs, all linearizable, and any failure replays from its seed |
 | 🗄️ [lakehouse](https://github.com/builtbyshailendra/lakehouse) | Apache Iceberg tables with a PostgreSQL catalog, read by DuckDB: 30 random kills and six racing writers, and never a partial or doubled day |
 | 📒 [event-ledger](https://github.com/builtbyshailendra/event-ledger) | Transfers with a transactional outbox and NATS JetStream: every event published once and applied once, even with processes killed mid-way |
 | ⏱️ [minitsdb](https://github.com/builtbyshailendra/minitsdb) | A small Prometheus-style time-series database: compression, write-ahead log, compaction, and PromQL answers checked against Prometheus's own engine |
@@ -153,6 +164,7 @@ I build with AI coding agents and hold the output to the bar of a teammate's pul
 ## Stack
 
 - **AI evaluation:** Harbor tasks, hidden graders, self-tested verifiers, RAG and agent evaluation suites
+- **AI in production:** releases of prompts and models with a budget for wrong answers, LLM serving and scheduling
 - **Cloud:** AWS, Azure
 - **Containers and delivery:** Docker, Kubernetes, Helm, Argo CD, Argo Rollouts, GitHub Actions
 - **Infrastructure as code:** Terraform
@@ -163,4 +175,5 @@ I build with AI coding agents and hold the output to the bar of a teammate's pul
 
 ## Find me
 
+Website: [builtbyshailendra.github.io](https://builtbyshailendra.github.io/)<br>
 LinkedIn: [shailendra-singh-devops](https://www.linkedin.com/in/shailendra-singh-devops/)
