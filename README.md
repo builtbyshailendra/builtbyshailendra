@@ -75,9 +75,9 @@ An LLM server, written from scratch without any library. Every answer comes with
 
 ### 📦 [drop-test](https://github.com/builtbyshailendra/drop-test)
 
-Does your Kubernetes rollout lose requests? This counts them, explains each one, writes the fix, and proves it on a copy. **[See a report](https://builtbyshailendra.github.io/drop-test/)**
+Does your Kubernetes rollout drop requests? This counts them, explains each one, writes the fix, and proves it on a copy. **[Try it](https://builtbyshailendra.github.io/drop-test/)**
 
-- In a normal tutorial shop, 95 of 923 requests were lost. With its fix, none
+- A deployment from a tutorial drops 271 of 1,055 requests. Change its settings, and watch a real rollout with exactly those
 - 11 planted mistakes, and it named every one
 - The blame is checked against the kernel's own records
 
