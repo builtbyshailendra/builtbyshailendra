@@ -88,7 +88,7 @@ Does your Kubernetes rollout drop requests? This counts them, explains each one,
 
 ### 🔏 [approve-once](https://github.com/builtbyshailendra/approve-once)
 
-An evaluation task for coding agents, made from a real bug in my own project: one human approval could run the same action twice.
+An exam for coding agents, made from a real bug of mine: six people approved a rollback at the same moment, and it ran six times. On the page, you're the reviewer: nine repairs, and not all of them work. **[Try it](https://builtbyshailendra.github.io/approve-once/)**
 
 - The grader sets up each race on purpose, so broken code is caught every time
 - 21 checks on the grader itself: 4 correct designs that must pass, 17 wrong answers that must fail
