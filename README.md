@@ -12,7 +12,7 @@ So I test things the way production breaks them: crashed releases, database outa
 
 ## ⭐ Featured projects
 
-You can try five of these six in your browser. They all lie on the desk of my [website](https://builtbyshailendra.github.io/).
+You can try all six in your browser. They lie on the desk of my [website](https://builtbyshailendra.github.io/).
 
 <table>
 <tr>
@@ -20,9 +20,9 @@ You can try five of these six in your browser. They all lie on the desk of my [w
 
 ### 🏛️ [outage-museum](https://github.com/builtbyshailendra/outage-museum)
 
-Eleven famous outages, from Facebook 2010 to Cloudflare 2026, rebuilt with real servers and small enough to run on a laptop. **[Visit it](https://builtbyshailendra.github.io/outage-museum/)**
+Twelve real outages, from Facebook 2010 to RIPE NCC 2026, rebuilt with real servers and small enough to run on a laptop. **[Visit it](https://builtbyshailendra.github.io/outage-museum/)**
 
-- Twelve safeguards tried on each. Four of them together stop all eleven
+- Twelve safeguards tried on each. Four of them together stop all twelve
 - The automatic undo stopped none by itself, and made one worse
 - Get paged and repair one, or let an AI agent work the shift
 
@@ -124,6 +124,7 @@ An exam for coding agents, made from a real bug of mine: in a test, six people a
 | 🚀 [deploy-baseline](https://github.com/builtbyshailendra/deploy-baseline) | A full-stack app in Docker, Compose and Kubernetes with Prometheus and Grafana. CI deploys a release that crashes on startup, and it's rolled back with 331 calls and 0 failures |
 | 🧯 [drill-operator](https://github.com/builtbyshailendra/drill-operator) | A Kubernetes operator that runs chaos drills safely: validated custom resource, crash-safe steps, puts back what it changed |
 | 🔭 [otel-pipeline](https://github.com/builtbyshailendra/otel-pipeline) | OpenTelemetry end to end: a custom Collector that scrubs card numbers and tokens, and tail sampling that keeps every error trace |
+| 🏷️ [span-budget](https://github.com/builtbyshailendra/span-budget) | Fails a build when a change puts IDs into span names or metric labels. Tried on OpenTelemetry's own packages: from 50 requests, the ASGI middleware alone makes 100 different span names, the FastAPI instrumentation 2 |
 | 🔁 [durable-agent](https://github.com/builtbyshailendra/durable-agent) | An incident-remediation agent run that survives crashes and waits for a human's approval, on DBOS durable workflows |
 | 🧩 [wasm-sandbox](https://github.com/builtbyshailendra/wasm-sandbox) | Runs untrusted WebAssembly plugins with no file, network or clock access by default, and hard limits on time and memory |
 
