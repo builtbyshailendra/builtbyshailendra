@@ -10,7 +10,7 @@ I build AI tools for operations teams. My favorite test starts with a customer w
 | Question | Try it | Inspect the work |
 | --- | --- | --- |
 | Why did an assistant cite a £5 fare when the passenger owed £9? | [Change the travel date](https://builtbyshailendra.github.io/policy-replay/) | [Policy Replay](https://github.com/builtbyshailendra/policy-replay) compares two retrieval strategies on 24 synthetic cases. |
-| Why did a retry create a second ticket after a database restore? | [Follow the retry](https://builtbyshailendra.github.io/write-witness/) | [Write Witness](https://github.com/builtbyshailendra/write-witness) restores two PostgreSQL dumps and checks the ticket, key and audit event. |
+| Why did a retry create a second ticket after a database restore? | [Compare eight outcomes](https://builtbyshailendra.github.io/write-witness/lab.html) | [Write Witness](https://github.com/builtbyshailendra/write-witness) checks ticket identity across restores, mixed versions and simultaneous requests. |
 
 For a live cluster experiment, [the rollback drill](https://github.com/builtbyshailendra/deploy-baseline/actions/runs/52896258868) kept one ticket and one creation event through 33 retries in a disposable Kubernetes cluster.
 
