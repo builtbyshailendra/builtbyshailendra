@@ -114,6 +114,7 @@ An exam for coding agents, made from a real bug of mine: in a test, six people a
 | 🤖 [field-copilot](https://github.com/builtbyshailendra/field-copilot) | One AI copilot platform deployed for two fictional customers: an on-call copilot and a policy copilot for nurses. Releases go out as canaries that need a passing quality check |
 | 🏥 [prior-auth-workbench](https://github.com/builtbyshailendra/prior-auth-workbench) | Prior-authorization intake for a fictional health plan: FHIR R4, X12 278, fax and CRM become one queue sorted by deadline. AI has to quote its source, and only people decide |
 | 🛡️ [mcp-gate](https://github.com/builtbyshailendra/mcp-gate) | A policy gateway between AI agents and their tools (MCP), deny by default, 8–20 µs per decision. Differential fuzzing found 2 real bugs, both fixed |
+| 🔌 [gateway-contract](https://github.com/builtbyshailendra/gateway-contract) | Runs four client libraries against "OpenAI-compatible" servers and shows which calls break. vLLM, Ollama, LiteLLM and llama.cpp only differ where a request should fail: Ollama kept 2,050 of a prompt's 300,030 tokens, and the client never hears about it |
 
 #### ☁️ Cloud, infrastructure as code and cost
 
